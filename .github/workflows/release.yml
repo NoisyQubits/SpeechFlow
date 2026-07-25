@@ -37,7 +37,7 @@ jobs:
 
       - name: Build sherpa-onnx static libs
         if: steps.sherpa-cache.outputs.cache-hit != 'true'
-        run: SHERPA_VERSION="$SHERPA_VERSION" scripts/build-sherpa.sh "$PWD/sherpa"
+        run: SHERPA_VERSION="$SHERPA_VERSION" bash scripts/build-sherpa.sh "$PWD/sherpa"
 
       - name: Build SpeechFlow.app
         run: SHERPA_ROOT="$PWD/sherpa" bash build.sh
