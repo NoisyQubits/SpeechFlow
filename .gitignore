@@ -1,0 +1,13 @@
+# Build output
+SpeechFlow.app/
+*.zip
+
+# Locally built sherpa-onnx dependency
+/sherpa/
+/../sherpa-onnx/
+
+# Downloaded model (installed to ~/Library/Application Support at runtime)
+moonshine-base/
+*.tar.bz2
+
+.DS_Store
